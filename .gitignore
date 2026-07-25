@@ -1,0 +1,19 @@
+# Python & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environments & IDEs
+.venv/
+venv/
+ENV/
+.vscode/
+.idea/
+
+# Dataset Archives & Temporary Files
+*.zip
+extracted_dataset/
+*.log
+.DS_Store

@@ -1,0 +1,18 @@
+{
+    "total_packets_analyzed": 5000,
+    "best_model": "Random Forest Classifier",
+    "accuracy_percentage": 100.0,
+    "detected_threats_summary": {
+        "BENIGN_TRAFFIC": 3255,
+        "CRITICAL_SPOOFING_ATTACK": 1391,
+        "HIGH_RISK_DOS_ATTACK": 354
+    },
+    "attack_class_breakdown": {
+        "BENIGN": 3255,
+        "STEERING_WHEEL_SPOOFING": 382,
+        "GAS_SPOOFING": 356,
+        "DoS_ATTACK": 354,
+        "RPM_SPOOFING": 343,
+        "SPEED_SPOOFING": 310
+    }
+}
